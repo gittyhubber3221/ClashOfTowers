@@ -1,0 +1,17 @@
+{
+  "name": "Tower Duel",
+  "short_name": "Tower Duel",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#efe6d6",
+  "theme_color": "#6b3e2f",
+  "icons": [
+    {
+      "src": "tower_duel_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
